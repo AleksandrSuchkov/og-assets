@@ -1,6 +1,40 @@
 {
   "items": [
     {
+      "played_at": "2026-11-30T19:56:25.847Z",
+      "track": {
+        "id": "4eC8Cq2Q6zIelJgF4nC2DK",
+        "name": "Everything's Magic",
+        "duration_ms": 231413,
+        "external_urls": {
+          "spotify": "https://open.spotify.com/track/4eC8Cq2Q6zIelJgF4nC2DK"
+        },
+        "artists": [
+          {
+            "id": "7xklw3WodFZiNNmQt3DIgp",
+            "name": "Angels & Airwaves"
+          }
+        ],
+        "album": {
+          "name": "I-Empire",
+          "images": [
+            {
+              "url": "https://i.scdn.co/image/ab67616d0000b27340f9a1328ceb7252193cae93",
+              "width": 640
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d00001e0240f9a1328ceb7252193cae93",
+              "width": 300
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d0000485140f9a1328ceb7252193cae93",
+              "width": 64
+            }
+          ]
+        }
+      }
+    },
+    {
       "played_at": "2026-11-30T09:26:26.565Z",
       "track": {
         "id": "4KqTGPPmXowMPEoShSVOta",
@@ -1566,142 +1600,6 @@
             },
             {
               "url": "https://i.scdn.co/image/ab67616d000048514ab8c82c0eb34462b2e25319",
-              "width": 64
-            }
-          ]
-        }
-      }
-    },
-    {
-      "played_at": "2026-11-26T11:32:55.627Z",
-      "track": {
-        "id": "7HdXRMw14roDx2a0COWk3M",
-        "name": "This Is Why",
-        "duration_ms": 207652,
-        "external_urls": {
-          "spotify": "https://open.spotify.com/track/7HdXRMw14roDx2a0COWk3M"
-        },
-        "artists": [
-          {
-            "id": "74XFHRwlV6OrjEM0A2NCMF",
-            "name": "Paramore"
-          }
-        ],
-        "album": {
-          "name": "This Is Why",
-          "images": [
-            {
-              "url": "https://i.scdn.co/image/ab67616d0000b27305f425b3ea2d3609d2d8b962",
-              "width": 640
-            },
-            {
-              "url": "https://i.scdn.co/image/ab67616d00001e0205f425b3ea2d3609d2d8b962",
-              "width": 300
-            },
-            {
-              "url": "https://i.scdn.co/image/ab67616d0000485105f425b3ea2d3609d2d8b962",
-              "width": 64
-            }
-          ]
-        }
-      }
-    },
-    {
-      "played_at": "2026-11-26T11:26:25.033Z",
-      "track": {
-        "id": "24CRDgNOgA72JLL7PHFjgB",
-        "name": "Anthem Part Two",
-        "duration_ms": 227200,
-        "external_urls": {
-          "spotify": "https://open.spotify.com/track/24CRDgNOgA72JLL7PHFjgB"
-        },
-        "artists": [
-          {
-            "id": "6FBDaR13swtiWwGhX1WQsP",
-            "name": "blink-182"
-          }
-        ],
-        "album": {
-          "name": "Take Off Your Pants And Jacket",
-          "images": [
-            {
-              "url": "https://i.scdn.co/image/ab67616d0000b273d9d27e5b56e2b983e54dba64",
-              "width": 640
-            },
-            {
-              "url": "https://i.scdn.co/image/ab67616d00001e02d9d27e5b56e2b983e54dba64",
-              "width": 300
-            },
-            {
-              "url": "https://i.scdn.co/image/ab67616d00004851d9d27e5b56e2b983e54dba64",
-              "width": 64
-            }
-          ]
-        }
-      }
-    },
-    {
-      "played_at": "2026-11-26T11:22:21.520Z",
-      "track": {
-        "id": "1N79IF2r8yr0gU3LQdrL9r",
-        "name": "Do It For Me Now",
-        "duration_ms": 273840,
-        "external_urls": {
-          "spotify": "https://open.spotify.com/track/1N79IF2r8yr0gU3LQdrL9r"
-        },
-        "artists": [
-          {
-            "id": "7xklw3WodFZiNNmQt3DIgp",
-            "name": "Angels & Airwaves"
-          }
-        ],
-        "album": {
-          "name": "We Don't Need To Whisper",
-          "images": [
-            {
-              "url": "https://i.scdn.co/image/ab67616d0000b2738803d5c289ccf6c092aa1a68",
-              "width": 640
-            },
-            {
-              "url": "https://i.scdn.co/image/ab67616d00001e028803d5c289ccf6c092aa1a68",
-              "width": 300
-            },
-            {
-              "url": "https://i.scdn.co/image/ab67616d000048518803d5c289ccf6c092aa1a68",
-              "width": 64
-            }
-          ]
-        }
-      }
-    },
-    {
-      "played_at": "2026-11-26T11:13:36.220Z",
-      "track": {
-        "id": "0YJ9FWWHn9EfnN0lHwbzvV",
-        "name": "Jigsaw Falling Into Place",
-        "duration_ms": 248893,
-        "external_urls": {
-          "spotify": "https://open.spotify.com/track/0YJ9FWWHn9EfnN0lHwbzvV"
-        },
-        "artists": [
-          {
-            "id": "4Z8W4fKeB5YxbusRsdQVPb",
-            "name": "Radiohead"
-          }
-        ],
-        "album": {
-          "name": "In Rainbows",
-          "images": [
-            {
-              "url": "https://i.scdn.co/image/ab67616d0000b273de3c04b5fc750b68899b20a9",
-              "width": 640
-            },
-            {
-              "url": "https://i.scdn.co/image/ab67616d00001e02de3c04b5fc750b68899b20a9",
-              "width": 300
-            },
-            {
-              "url": "https://i.scdn.co/image/ab67616d00004851de3c04b5fc750b68899b20a9",
               "width": 64
             }
           ]
