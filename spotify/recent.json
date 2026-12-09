@@ -1,6 +1,74 @@
 {
   "items": [
     {
+      "played_at": "2026-12-09T07:45:05.833Z",
+      "track": {
+        "id": "7j6PWLaubVavCLE4peea8S",
+        "name": "Backseat",
+        "duration_ms": 383400,
+        "external_urls": {
+          "spotify": "https://open.spotify.com/track/7j6PWLaubVavCLE4peea8S"
+        },
+        "artists": [
+          {
+            "id": "6O9vGMmTwzihULICPCsNf2",
+            "name": "Balu Brigada"
+          }
+        ],
+        "album": {
+          "name": "Portal",
+          "images": [
+            {
+              "url": "https://i.scdn.co/image/ab67616d0000b2731fc8017bbf246da18b953789",
+              "width": 640
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d00001e021fc8017bbf246da18b953789",
+              "width": 300
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d000048511fc8017bbf246da18b953789",
+              "width": 64
+            }
+          ]
+        }
+      }
+    },
+    {
+      "played_at": "2026-12-09T07:42:09.602Z",
+      "track": {
+        "id": "3xVHbWPoi5Qn95ZDIsVjxX",
+        "name": "Backseat",
+        "duration_ms": 385898,
+        "external_urls": {
+          "spotify": "https://open.spotify.com/track/3xVHbWPoi5Qn95ZDIsVjxX"
+        },
+        "artists": [
+          {
+            "id": "6O9vGMmTwzihULICPCsNf2",
+            "name": "Balu Brigada"
+          }
+        ],
+        "album": {
+          "name": "Backseat",
+          "images": [
+            {
+              "url": "https://i.scdn.co/image/ab6742d3000053b78c8282f05e4ff3dc0aa9aeab",
+              "width": 1280
+            },
+            {
+              "url": "https://i.scdn.co/image/ab6742d3000053b78c8282f05e4ff3dc0aa9aeab",
+              "width": 1280
+            },
+            {
+              "url": "https://i.scdn.co/image/ab6742d3000052b78c8282f05e4ff3dc0aa9aeab",
+              "width": 640
+            }
+          ]
+        }
+      }
+    },
+    {
       "played_at": "2026-12-08T17:33:59.710Z",
       "track": {
         "id": "7j6PWLaubVavCLE4peea8S",
