@@ -1,6 +1,176 @@
 {
   "items": [
     {
+      "played_at": "2026-12-10T09:02:56.440Z",
+      "track": {
+        "id": "2vbrrGQo4vIl2bTG4dDZ4i",
+        "name": "King of Having Fun",
+        "duration_ms": 227528,
+        "external_urls": {
+          "spotify": "https://open.spotify.com/track/2vbrrGQo4vIl2bTG4dDZ4i"
+        },
+        "artists": [
+          {
+            "id": "3C6wmSgnZuqxVQyBWujBsn",
+            "name": "Medium Build"
+          }
+        ],
+        "album": {
+          "name": "King of Having Fun",
+          "images": [
+            {
+              "url": "https://i.scdn.co/image/ab67616d0000b27374fafb84589a0c6d55ec6264",
+              "width": 640
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d00001e0274fafb84589a0c6d55ec6264",
+              "width": 300
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d0000485174fafb84589a0c6d55ec6264",
+              "width": 64
+            }
+          ]
+        }
+      }
+    },
+    {
+      "played_at": "2026-12-10T08:57:57.791Z",
+      "track": {
+        "id": "1QA6xgUEZ1BqOj2xuroM3N",
+        "name": "On Video",
+        "duration_ms": 211774,
+        "external_urls": {
+          "spotify": "https://open.spotify.com/track/1QA6xgUEZ1BqOj2xuroM3N"
+        },
+        "artists": [
+          {
+            "id": "1r1uxoy19fzMxunt3ONAkG",
+            "name": "Phoebe Bridgers"
+          }
+        ],
+        "album": {
+          "name": "Primetime (Original Soundtrack)",
+          "images": [
+            {
+              "url": "https://i.scdn.co/image/ab67616d0000b273f90ef8fe553332ab0092f8e1",
+              "width": 640
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d00001e02f90ef8fe553332ab0092f8e1",
+              "width": 300
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d00004851f90ef8fe553332ab0092f8e1",
+              "width": 64
+            }
+          ]
+        }
+      }
+    },
+    {
+      "played_at": "2026-12-10T08:53:14.881Z",
+      "track": {
+        "id": "0j0Xae7CpwZHoC1QFhIpFb",
+        "name": "Bottle",
+        "duration_ms": 258353,
+        "external_urls": {
+          "spotify": "https://open.spotify.com/track/0j0Xae7CpwZHoC1QFhIpFb"
+        },
+        "artists": [
+          {
+            "id": "0NB5HROxc8dDBXpkIi1v3d",
+            "name": "Remi Wolf"
+          }
+        ],
+        "album": {
+          "name": "Mud",
+          "images": [
+            {
+              "url": "https://i.scdn.co/image/ab67616d0000b273fa3db827a24dd8dbaa1bf245",
+              "width": 640
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d00001e02fa3db827a24dd8dbaa1bf245",
+              "width": 300
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d00004851fa3db827a24dd8dbaa1bf245",
+              "width": 64
+            }
+          ]
+        }
+      }
+    },
+    {
+      "played_at": "2026-12-10T08:48:19.884Z",
+      "track": {
+        "id": "5lgOUdoMBB3eZuSmc5HL4r",
+        "name": "Losing a Whole Year",
+        "duration_ms": 200640,
+        "external_urls": {
+          "spotify": "https://open.spotify.com/track/5lgOUdoMBB3eZuSmc5HL4r"
+        },
+        "artists": [
+          {
+            "id": "6TcnmlCSxihzWOQJ8k0rNS",
+            "name": "Third Eye Blind"
+          }
+        ],
+        "album": {
+          "name": "Third Eye Blind",
+          "images": [
+            {
+              "url": "https://i.scdn.co/image/ab67616d0000b2730c12ef918102b8d303dc9e9b",
+              "width": 640
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d00001e020c12ef918102b8d303dc9e9b",
+              "width": 300
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d000048510c12ef918102b8d303dc9e9b",
+              "width": 64
+            }
+          ]
+        }
+      }
+    },
+    {
+      "played_at": "2026-12-09T09:05:39.361Z",
+      "track": {
+        "id": "6GCcY6dVDVGxo52OZq9HVW",
+        "name": "Sideways",
+        "duration_ms": 187733,
+        "external_urls": {
+          "spotify": "https://open.spotify.com/track/6GCcY6dVDVGxo52OZq9HVW"
+        },
+        "artists": [
+          {
+            "id": "6O9vGMmTwzihULICPCsNf2",
+            "name": "Balu Brigada"
+          }
+        ],
+        "album": {
+          "name": "Portal",
+          "images": [
+            {
+              "url": "https://i.scdn.co/image/ab67616d0000b2731fc8017bbf246da18b953789",
+              "width": 640
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d00001e021fc8017bbf246da18b953789",
+              "width": 300
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d000048511fc8017bbf246da18b953789",
+              "width": 64
+            }
+          ]
+        }
+      }
+    },
+    {
       "played_at": "2026-12-09T07:45:05.833Z",
       "track": {
         "id": "7j6PWLaubVavCLE4peea8S",
