@@ -1,6 +1,298 @@
 {
   "items": [
     {
+      "played_at": "2026-12-16T06:50:57.227Z",
+      "track": {
+        "id": "2nxsLJwW4eFDwl36fUQJWe",
+        "name": "Going to Babble On",
+        "duration_ms": 246226,
+        "external_urls": {
+          "spotify": "https://open.spotify.com/track/2nxsLJwW4eFDwl36fUQJWe"
+        },
+        "artists": [
+          {
+            "id": "0epOFNiUfyON9EYx7Tpr6V",
+            "name": "The Strokes"
+          }
+        ],
+        "album": {
+          "name": "Reality Awaits",
+          "images": [
+            {
+              "url": "https://i.scdn.co/image/ab67616d0000b2736b458d1409d938dad4e3ba2c",
+              "width": 640
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d00001e026b458d1409d938dad4e3ba2c",
+              "width": 300
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d000048516b458d1409d938dad4e3ba2c",
+              "width": 64
+            }
+          ]
+        }
+      }
+    },
+    {
+      "played_at": "2026-12-16T06:46:17.348Z",
+      "track": {
+        "id": "1KgfeuVn5OlsBEtoEmBa1t",
+        "name": "Live Forever",
+        "duration_ms": 276866,
+        "external_urls": {
+          "spotify": "https://open.spotify.com/track/1KgfeuVn5OlsBEtoEmBa1t"
+        },
+        "artists": [
+          {
+            "id": "2DaxqgrOhkeH0fpeiQq2f4",
+            "name": "Oasis"
+          }
+        ],
+        "album": {
+          "name": "Definitely Maybe",
+          "images": [
+            {
+              "url": "https://i.scdn.co/image/ab67616d0000b273820bf2b8036d5a2094daf3c6",
+              "width": 640
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d00001e02820bf2b8036d5a2094daf3c6",
+              "width": 300
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d00004851820bf2b8036d5a2094daf3c6",
+              "width": 64
+            }
+          ]
+        }
+      }
+    },
+    {
+      "played_at": "2026-12-16T06:40:52.289Z",
+      "track": {
+        "id": "0umDVf77ygI5RiVp9OvNDj",
+        "name": "Pyro",
+        "duration_ms": 250533,
+        "external_urls": {
+          "spotify": "https://open.spotify.com/track/0umDVf77ygI5RiVp9OvNDj"
+        },
+        "artists": [
+          {
+            "id": "2qk9voo8llSGYcZ6xrBzKx",
+            "name": "Kings of Leon"
+          }
+        ],
+        "album": {
+          "name": "Come Around Sundown (Expanded Edition)",
+          "images": [
+            {
+              "url": "https://i.scdn.co/image/ab67616d0000b273496ed45f8f3dddaf410fd86e",
+              "width": 640
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d00001e02496ed45f8f3dddaf410fd86e",
+              "width": 300
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d00004851496ed45f8f3dddaf410fd86e",
+              "width": 64
+            }
+          ]
+        }
+      }
+    },
+    {
+      "played_at": "2026-12-16T06:36:44.545Z",
+      "track": {
+        "id": "7lomc9PHi351BSLBl77bWn",
+        "name": "LOSE YOUR SELF",
+        "duration_ms": 258509,
+        "external_urls": {
+          "spotify": "https://open.spotify.com/track/7lomc9PHi351BSLBl77bWn"
+        },
+        "artists": [
+          {
+            "id": "31jvzuB4ikftPQZJwrYfCF",
+            "name": "Enter Shikari"
+          }
+        ],
+        "album": {
+          "name": "Lose Your Self",
+          "images": [
+            {
+              "url": "https://i.scdn.co/image/ab67616d0000b273e97fd0f9a33418d11580765e",
+              "width": 640
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d00001e02e97fd0f9a33418d11580765e",
+              "width": 300
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d00004851e97fd0f9a33418d11580765e",
+              "width": 64
+            }
+          ]
+        }
+      }
+    },
+    {
+      "played_at": "2026-12-16T06:32:06.144Z",
+      "track": {
+        "id": "1akuT1qSIAoOhpPhUxGpyR",
+        "name": "Starting From Zero (feat. Michael McDonald) [From GTAVI: Original Score]",
+        "duration_ms": 190538,
+        "external_urls": {
+          "spotify": "https://open.spotify.com/track/1akuT1qSIAoOhpPhUxGpyR"
+        },
+        "artists": [
+          {
+            "id": "1gR0gsQYfi6joyO1dlp76N",
+            "name": "Justice"
+          },
+          {
+            "id": "24hJWbo98sH84tb0nkeaqy",
+            "name": "Michael McDonald"
+          },
+          {
+            "id": "15o7qdDTBzs6xWRUYUtZc1",
+            "name": "Grand Theft Auto VI"
+          }
+        ],
+        "album": {
+          "name": "Starting From Zero (feat. Michael McDonald) [From GTAVI: Original Score]",
+          "images": [
+            {
+              "url": "https://i.scdn.co/image/ab67616d0000b273e16ce775a36dd9e1ad777b47",
+              "width": 640
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d00001e02e16ce775a36dd9e1ad777b47",
+              "width": 300
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d00004851e16ce775a36dd9e1ad777b47",
+              "width": 64
+            }
+          ]
+        }
+      }
+    },
+    {
+      "played_at": "2026-12-16T06:28:58.368Z",
+      "track": {
+        "id": "4xky00dG5QjlTiKObRX5K3",
+        "name": "Want Out Of Life",
+        "duration_ms": 206360,
+        "external_urls": {
+          "spotify": "https://open.spotify.com/track/4xky00dG5QjlTiKObRX5K3"
+        },
+        "artists": [
+          {
+            "id": "7gHscNMDI8FF8pcgrV8eIn",
+            "name": "Matt Maeson"
+          },
+          {
+            "id": "1Li0eIWeMeWcOOWpImcG9H",
+            "name": "Albert Hammond Jr"
+          },
+          {
+            "id": "6hQS54VPpxunuwR0W7usuo",
+            "name": "The Technicolors"
+          }
+        ],
+        "album": {
+          "name": "Want Out Of Life",
+          "images": [
+            {
+              "url": "https://i.scdn.co/image/ab67616d0000b2739891fffba89b38c3dd85439a",
+              "width": 640
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d00001e029891fffba89b38c3dd85439a",
+              "width": 300
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d000048519891fffba89b38c3dd85439a",
+              "width": 64
+            }
+          ]
+        }
+      }
+    },
+    {
+      "played_at": "2026-12-16T06:25:14.141Z",
+      "track": {
+        "id": "3AXWgOtbWI2iz0M8A1RViV",
+        "name": "Lorazepam (ESF \"Bonus Round\")",
+        "duration_ms": 256511,
+        "external_urls": {
+          "spotify": "https://open.spotify.com/track/3AXWgOtbWI2iz0M8A1RViV"
+        },
+        "artists": [
+          {
+            "id": "2gbT6GPXMis0OAkZbEQCYB",
+            "name": "Pinegrove"
+          }
+        ],
+        "album": {
+          "name": "Everything So Far – 11th Anniversary Edition",
+          "images": [
+            {
+              "url": "https://i.scdn.co/image/ab67616d0000b2734756e5eb5d1e29dc30f2c1a4",
+              "width": 640
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d00001e024756e5eb5d1e29dc30f2c1a4",
+              "width": 300
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d000048514756e5eb5d1e29dc30f2c1a4",
+              "width": 64
+            }
+          ]
+        }
+      }
+    },
+    {
+      "played_at": "2026-12-16T06:20:20.137Z",
+      "track": {
+        "id": "5342n3vYxQg9xjdnbx3Ery",
+        "name": "Doomsday Generation (Slacker For The Ages) [feat. Walter Schreifels]",
+        "duration_ms": 223045,
+        "external_urls": {
+          "spotify": "https://open.spotify.com/track/5342n3vYxQg9xjdnbx3Ery"
+        },
+        "artists": [
+          {
+            "id": "4UXqAaa6dQYAk18Lv7PEgX",
+            "name": "Fall Out Boy"
+          },
+          {
+            "id": "1RuSQyNZvgiJ6qHsBlxeuR",
+            "name": "Walter Schreifels"
+          }
+        ],
+        "album": {
+          "name": "Doomsday Generation (Slacker For The Ages)",
+          "images": [
+            {
+              "url": "https://i.scdn.co/image/ab67616d0000b2731ca620294f69825f7a3c3283",
+              "width": 640
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d00001e021ca620294f69825f7a3c3283",
+              "width": 300
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d000048511ca620294f69825f7a3c3283",
+              "width": 64
+            }
+          ]
+        }
+      }
+    },
+    {
       "played_at": "2026-12-15T13:27:52.205Z",
       "track": {
         "id": "3UUCWzfdWrfgAGbELNB6Hy",
@@ -1432,278 +1724,6 @@
     },
     {
       "played_at": "2026-12-14T07:24:29.401Z",
-      "track": {
-        "id": "5S6Lu1hiwmipUZZV4g9n1Z",
-        "name": "Wish Upon You",
-        "duration_ms": 277248,
-        "external_urls": {
-          "spotify": "https://open.spotify.com/track/5S6Lu1hiwmipUZZV4g9n1Z"
-        },
-        "artists": [
-          {
-            "id": "0zzKEeF2bAVKrWeKc9CyJV",
-            "name": "Florence Road"
-          }
-        ],
-        "album": {
-          "name": "Wish Upon You",
-          "images": [
-            {
-              "url": "https://i.scdn.co/image/ab67616d0000b273d7adac455b79b3409dff76c2",
-              "width": 640
-            },
-            {
-              "url": "https://i.scdn.co/image/ab67616d00001e02d7adac455b79b3409dff76c2",
-              "width": 300
-            },
-            {
-              "url": "https://i.scdn.co/image/ab67616d00004851d7adac455b79b3409dff76c2",
-              "width": 64
-            }
-          ]
-        }
-      }
-    },
-    {
-      "played_at": "2026-12-11T04:56:09.448Z",
-      "track": {
-        "id": "3jfBAo3lzwD75pOtRQiGY1",
-        "name": "絶縁",
-        "duration_ms": 390101,
-        "external_urls": {
-          "spotify": "https://open.spotify.com/track/3jfBAo3lzwD75pOtRQiGY1"
-        },
-        "artists": [
-          {
-            "id": "7mPU5YS06Msig34yoAHBHL",
-            "name": "Trooper Salute"
-          }
-        ],
-        "album": {
-          "name": "絶縁",
-          "images": [
-            {
-              "url": "https://i.scdn.co/image/ab67616d0000b27397513818642fd5279e21fe9a",
-              "width": 640
-            },
-            {
-              "url": "https://i.scdn.co/image/ab67616d00001e0297513818642fd5279e21fe9a",
-              "width": 300
-            },
-            {
-              "url": "https://i.scdn.co/image/ab67616d0000485197513818642fd5279e21fe9a",
-              "width": 64
-            }
-          ]
-        }
-      }
-    },
-    {
-      "played_at": "2026-12-10T21:18:55.061Z",
-      "track": {
-        "id": "3jfBAo3lzwD75pOtRQiGY1",
-        "name": "絶縁",
-        "duration_ms": 390101,
-        "external_urls": {
-          "spotify": "https://open.spotify.com/track/3jfBAo3lzwD75pOtRQiGY1"
-        },
-        "artists": [
-          {
-            "id": "7mPU5YS06Msig34yoAHBHL",
-            "name": "Trooper Salute"
-          }
-        ],
-        "album": {
-          "name": "絶縁",
-          "images": [
-            {
-              "url": "https://i.scdn.co/image/ab67616d0000b27397513818642fd5279e21fe9a",
-              "width": 640
-            },
-            {
-              "url": "https://i.scdn.co/image/ab67616d00001e0297513818642fd5279e21fe9a",
-              "width": 300
-            },
-            {
-              "url": "https://i.scdn.co/image/ab67616d0000485197513818642fd5279e21fe9a",
-              "width": 64
-            }
-          ]
-        }
-      }
-    },
-    {
-      "played_at": "2026-12-10T13:38:57.387Z",
-      "track": {
-        "id": "2RJuCZXtZYubzTW78kmaBx",
-        "name": "孤独の発明",
-        "duration_ms": 203506,
-        "external_urls": {
-          "spotify": "https://open.spotify.com/track/2RJuCZXtZYubzTW78kmaBx"
-        },
-        "artists": [
-          {
-            "id": "0rpKM0MniNkXM1SLSglYUZ",
-            "name": "toe"
-          }
-        ],
-        "album": {
-          "name": "the book about my idle plot on a vague anxiety",
-          "images": [
-            {
-              "url": "https://i.scdn.co/image/ab67616d0000b273b5a7cac5f838dcd77512037d",
-              "width": 640
-            },
-            {
-              "url": "https://i.scdn.co/image/ab67616d00001e02b5a7cac5f838dcd77512037d",
-              "width": 300
-            },
-            {
-              "url": "https://i.scdn.co/image/ab67616d00004851b5a7cac5f838dcd77512037d",
-              "width": 64
-            }
-          ]
-        }
-      }
-    },
-    {
-      "played_at": "2026-12-10T13:35:36.583Z",
-      "track": {
-        "id": "2vLgTJ8YADmKDvrfkrUCaJ",
-        "name": "The Last Song",
-        "duration_ms": 300386,
-        "external_urls": {
-          "spotify": "https://open.spotify.com/track/2vLgTJ8YADmKDvrfkrUCaJ"
-        },
-        "artists": [
-          {
-            "id": "3vAaWhdBR38Q02ohXqaNHT",
-            "name": "The All-American Rejects"
-          }
-        ],
-        "album": {
-          "name": "The All-American Rejects",
-          "images": [
-            {
-              "url": "https://i.scdn.co/image/ab67616d0000b273eba2acd1d78fc80ed234af0b",
-              "width": 640
-            },
-            {
-              "url": "https://i.scdn.co/image/ab67616d00001e02eba2acd1d78fc80ed234af0b",
-              "width": 300
-            },
-            {
-              "url": "https://i.scdn.co/image/ab67616d00004851eba2acd1d78fc80ed234af0b",
-              "width": 64
-            }
-          ]
-        }
-      }
-    },
-    {
-      "played_at": "2026-12-10T13:31:02.775Z",
-      "track": {
-        "id": "1EHh1fC9FCKw31wotfXx7L",
-        "name": "How Far We've Come",
-        "duration_ms": 212253,
-        "external_urls": {
-          "spotify": "https://open.spotify.com/track/1EHh1fC9FCKw31wotfXx7L"
-        },
-        "artists": [
-          {
-            "id": "3Ngh2zDBRPEriyxQDAMKd1",
-            "name": "Matchbox Twenty"
-          }
-        ],
-        "album": {
-          "name": "How Far We've Come",
-          "images": [
-            {
-              "url": "https://i.scdn.co/image/ab67616d0000b2730f9b32498b1d1053d4cc5c9c",
-              "width": 640
-            },
-            {
-              "url": "https://i.scdn.co/image/ab67616d00001e020f9b32498b1d1053d4cc5c9c",
-              "width": 300
-            },
-            {
-              "url": "https://i.scdn.co/image/ab67616d000048510f9b32498b1d1053d4cc5c9c",
-              "width": 64
-            }
-          ]
-        }
-      }
-    },
-    {
-      "played_at": "2026-12-10T13:27:33.277Z",
-      "track": {
-        "id": "29edGmNPbEZXFAxa4bu2ze",
-        "name": "Wounded - 2008 Remaster",
-        "duration_ms": 291373,
-        "external_urls": {
-          "spotify": "https://open.spotify.com/track/29edGmNPbEZXFAxa4bu2ze"
-        },
-        "artists": [
-          {
-            "id": "6TcnmlCSxihzWOQJ8k0rNS",
-            "name": "Third Eye Blind"
-          }
-        ],
-        "album": {
-          "name": "Blue",
-          "images": [
-            {
-              "url": "https://i.scdn.co/image/ab67616d0000b2738bddec87e3b08d74da431842",
-              "width": 640
-            },
-            {
-              "url": "https://i.scdn.co/image/ab67616d00001e028bddec87e3b08d74da431842",
-              "width": 300
-            },
-            {
-              "url": "https://i.scdn.co/image/ab67616d000048518bddec87e3b08d74da431842",
-              "width": 64
-            }
-          ]
-        }
-      }
-    },
-    {
-      "played_at": "2026-12-10T13:16:43.827Z",
-      "track": {
-        "id": "2km0sa7d4W5kgO4TU0KdPz",
-        "name": "Whatever You Wanna",
-        "duration_ms": 211486,
-        "external_urls": {
-          "spotify": "https://open.spotify.com/track/2km0sa7d4W5kgO4TU0KdPz"
-        },
-        "artists": [
-          {
-            "id": "4iS7gVZUawLaXYADeRZL36",
-            "name": "Annabelle Dinda"
-          }
-        ],
-        "album": {
-          "name": "Whatever You Wanna",
-          "images": [
-            {
-              "url": "https://i.scdn.co/image/ab67616d0000b273d36b4368a5464d444bdbc8be",
-              "width": 640
-            },
-            {
-              "url": "https://i.scdn.co/image/ab67616d00001e02d36b4368a5464d444bdbc8be",
-              "width": 300
-            },
-            {
-              "url": "https://i.scdn.co/image/ab67616d00004851d36b4368a5464d444bdbc8be",
-              "width": 64
-            }
-          ]
-        }
-      }
-    },
-    {
-      "played_at": "2026-12-10T13:13:15.156Z",
       "track": {
         "id": "5S6Lu1hiwmipUZZV4g9n1Z",
         "name": "Wish Upon You",
