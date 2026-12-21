@@ -1,6 +1,354 @@
 {
   "items": [
     {
+      "played_at": "2026-12-21T04:54:46.399Z",
+      "track": {
+        "id": "6d4M0jTN99BlIhXqudRY1P",
+        "name": "Rain Text",
+        "duration_ms": 229787,
+        "external_urls": {
+          "spotify": "https://open.spotify.com/track/6d4M0jTN99BlIhXqudRY1P"
+        },
+        "artists": [
+          {
+            "id": "4OvJFVWAVUMJJdvUyQFn7b",
+            "name": "ilen"
+          }
+        ],
+        "album": {
+          "name": "Rain Text",
+          "images": [
+            {
+              "url": "https://i.scdn.co/image/ab67616d0000b2733113e188cda2f5fdc40c7403",
+              "width": 640
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d00001e023113e188cda2f5fdc40c7403",
+              "width": 300
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d000048513113e188cda2f5fdc40c7403",
+              "width": 64
+            }
+          ]
+        }
+      }
+    },
+    {
+      "played_at": "2026-12-21T04:50:59.387Z",
+      "track": {
+        "id": "6P6MP3ureIZPmmeS1Mzziv",
+        "name": "I Don't Think You'd Understand",
+        "duration_ms": 160687,
+        "external_urls": {
+          "spotify": "https://open.spotify.com/track/6P6MP3ureIZPmmeS1Mzziv"
+        },
+        "artists": [
+          {
+            "id": "7n0i6RECXvCkOElGs6IP97",
+            "name": "Rec Hall"
+          }
+        ],
+        "album": {
+          "name": "You Know Where To Find Me",
+          "images": [
+            {
+              "url": "https://i.scdn.co/image/ab67616d0000b273fc607decf9e9b1072afef4ae",
+              "width": 640
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d00001e02fc607decf9e9b1072afef4ae",
+              "width": 300
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d00004851fc607decf9e9b1072afef4ae",
+              "width": 64
+            }
+          ]
+        }
+      }
+    },
+    {
+      "played_at": "2026-12-21T04:48:21.495Z",
+      "track": {
+        "id": "1RlQcYsgqSGqkK93oCbw8o",
+        "name": "That's Life",
+        "duration_ms": 231525,
+        "external_urls": {
+          "spotify": "https://open.spotify.com/track/1RlQcYsgqSGqkK93oCbw8o"
+        },
+        "artists": [
+          {
+            "id": "7vjRpVXoecwKTEsrb9iscj",
+            "name": "Jadu Heart"
+          }
+        ],
+        "album": {
+          "name": "That's Life",
+          "images": [
+            {
+              "url": "https://i.scdn.co/image/ab67616d0000b27397392613dd31ff0c84e46197",
+              "width": 640
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d00001e0297392613dd31ff0c84e46197",
+              "width": 300
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d0000485197392613dd31ff0c84e46197",
+              "width": 64
+            }
+          ]
+        }
+      }
+    },
+    {
+      "played_at": "2026-12-21T04:44:32.746Z",
+      "track": {
+        "id": "6eZdZWIjhIGU7OR0FhmvqJ",
+        "name": "No Punctuation",
+        "duration_ms": 197373,
+        "external_urls": {
+          "spotify": "https://open.spotify.com/track/6eZdZWIjhIGU7OR0FhmvqJ"
+        },
+        "artists": [
+          {
+            "id": "35l9BRT7MXmM8bv2WDQiyB",
+            "name": "beabadoobee"
+          }
+        ],
+        "album": {
+          "name": "No Punctuation",
+          "images": [
+            {
+              "url": "https://i.scdn.co/image/ab67616d0000b273c0a694701ef34b3bfb4ab6f0",
+              "width": 640
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d00001e02c0a694701ef34b3bfb4ab6f0",
+              "width": 300
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d00004851c0a694701ef34b3bfb4ab6f0",
+              "width": 64
+            }
+          ]
+        }
+      }
+    },
+    {
+      "played_at": "2026-12-21T04:40:37.922Z",
+      "track": {
+        "id": "1Xz4CemiHTGGmjcA9DwKyC",
+        "name": "You're My Star",
+        "duration_ms": 268137,
+        "external_urls": {
+          "spotify": "https://open.spotify.com/track/1Xz4CemiHTGGmjcA9DwKyC"
+        },
+        "artists": [
+          {
+            "id": "21UJ7PRWb3Etgsu99f8yo8",
+            "name": "Stereophonics"
+          }
+        ],
+        "album": {
+          "name": "Tune! Ultimate Collection 96 - 26",
+          "images": [
+            {
+              "url": "https://i.scdn.co/image/ab67616d0000b27319cc76419067d7e276120077",
+              "width": 640
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d00001e0219cc76419067d7e276120077",
+              "width": 300
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d0000485119cc76419067d7e276120077",
+              "width": 64
+            }
+          ]
+        }
+      }
+    },
+    {
+      "played_at": "2026-12-21T04:16:05.176Z",
+      "track": {
+        "id": "06bgeYbgcluBuklyiV8Le6",
+        "name": "The End.",
+        "duration_ms": 232000,
+        "external_urls": {
+          "spotify": "https://open.spotify.com/track/06bgeYbgcluBuklyiV8Le6"
+        },
+        "artists": [
+          {
+            "id": "6O9vGMmTwzihULICPCsNf2",
+            "name": "Balu Brigada"
+          }
+        ],
+        "album": {
+          "name": "Portal (The Otherside)",
+          "images": [
+            {
+              "url": "https://i.scdn.co/image/ab67616d0000b273cf7f12a56e04c949423617c8",
+              "width": 640
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d00001e02cf7f12a56e04c949423617c8",
+              "width": 300
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d00004851cf7f12a56e04c949423617c8",
+              "width": 64
+            }
+          ]
+        }
+      }
+    },
+    {
+      "played_at": "2026-12-21T04:12:15.901Z",
+      "track": {
+        "id": "5KDrHiBaOVJLLdzc8dJ5Vs",
+        "name": "Water",
+        "duration_ms": 215099,
+        "external_urls": {
+          "spotify": "https://open.spotify.com/track/5KDrHiBaOVJLLdzc8dJ5Vs"
+        },
+        "artists": [
+          {
+            "id": "1asSK5d79kA4LoNp4LmV3z",
+            "name": "VEAUX"
+          }
+        ],
+        "album": {
+          "name": "Water",
+          "images": [
+            {
+              "url": "https://i.scdn.co/image/ab67616d0000b27366bf33bcd01c68e1276b4994",
+              "width": 640
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d00001e0266bf33bcd01c68e1276b4994",
+              "width": 300
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d0000485166bf33bcd01c68e1276b4994",
+              "width": 64
+            }
+          ]
+        }
+      }
+    },
+    {
+      "played_at": "2026-12-21T04:08:27.175Z",
+      "track": {
+        "id": "4JOQXdIU5hhF1uN7CwsPCA",
+        "name": "十纏 - LIVE",
+        "duration_ms": 94840,
+        "external_urls": {
+          "spotify": "https://open.spotify.com/track/4JOQXdIU5hhF1uN7CwsPCA"
+        },
+        "artists": [
+          {
+            "id": "7mPU5YS06Msig34yoAHBHL",
+            "name": "Trooper Salute"
+          }
+        ],
+        "album": {
+          "name": "Trooper Salute Live - 2026",
+          "images": [
+            {
+              "url": "https://i.scdn.co/image/ab67616d0000b2739e04197e10df98131951aacc",
+              "width": 640
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d00001e029e04197e10df98131951aacc",
+              "width": 300
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d000048519e04197e10df98131951aacc",
+              "width": 64
+            }
+          ]
+        }
+      }
+    },
+    {
+      "played_at": "2026-12-21T04:03:26.574Z",
+      "track": {
+        "id": "6cNbh4S4L2sq0ki1y5U5lJ",
+        "name": "Somebody Told Me - Solomun Remix",
+        "duration_ms": 221262,
+        "external_urls": {
+          "spotify": "https://open.spotify.com/track/6cNbh4S4L2sq0ki1y5U5lJ"
+        },
+        "artists": [
+          {
+            "id": "0C0XlULifJtAgn6ZNCW2eu",
+            "name": "The Killers"
+          },
+          {
+            "id": "5wJK4kQAkVGjqM9x46KQOC",
+            "name": "Solomun"
+          }
+        ],
+        "album": {
+          "name": "Somebody Told Me (Solomun Remix)",
+          "images": [
+            {
+              "url": "https://i.scdn.co/image/ab67616d0000b273b61821e7719e003db99d0245",
+              "width": 640
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d00001e02b61821e7719e003db99d0245",
+              "width": 300
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d00004851b61821e7719e003db99d0245",
+              "width": 64
+            }
+          ]
+        }
+      }
+    },
+    {
+      "played_at": "2026-12-21T03:57:53.070Z",
+      "track": {
+        "id": "2QcIjtvF7nbwLdIaJzQDf4",
+        "name": "Fat Lip - Diamond Version",
+        "duration_ms": 227019,
+        "external_urls": {
+          "spotify": "https://open.spotify.com/track/2QcIjtvF7nbwLdIaJzQDf4"
+        },
+        "artists": [
+          {
+            "id": "0qT79UgT5tY4yudH9VfsdT",
+            "name": "Sum 41"
+          },
+          {
+            "id": "4qJK4cVUMM04auRU8oa4bf",
+            "name": "Deryck Whibley"
+          }
+        ],
+        "album": {
+          "name": "Fat Lip (Diamond Version)",
+          "images": [
+            {
+              "url": "https://i.scdn.co/image/ab67616d0000b273ea4a5678d5fafb2bf7efe05f",
+              "width": 640
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d00001e02ea4a5678d5fafb2bf7efe05f",
+              "width": 300
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d00004851ea4a5678d5fafb2bf7efe05f",
+              "width": 64
+            }
+          ]
+        }
+      }
+    },
+    {
       "played_at": "2026-12-20T16:12:35.552Z",
       "track": {
         "id": "3lGUSc1x03KLsxKuyIEYf1",
@@ -1358,346 +1706,6 @@
             },
             {
               "url": "https://i.scdn.co/image/ab67616d000048511a61a0637f0d90538a950303",
-              "width": 64
-            }
-          ]
-        }
-      }
-    },
-    {
-      "played_at": "2026-12-20T13:15:36.133Z",
-      "track": {
-        "id": "4qW3BbQAwZsrnu8a3ZRdyT",
-        "name": "Self Aware",
-        "duration_ms": 180740,
-        "external_urls": {
-          "spotify": "https://open.spotify.com/track/4qW3BbQAwZsrnu8a3ZRdyT"
-        },
-        "artists": [
-          {
-            "id": "5mHUmlJWkcoOk1NbjfrXWz",
-            "name": "Temper City"
-          }
-        ],
-        "album": {
-          "name": "Self Aware",
-          "images": [
-            {
-              "url": "https://i.scdn.co/image/ab67616d0000b273d6c26d2ae723f7ab553d64cc",
-              "width": 640
-            },
-            {
-              "url": "https://i.scdn.co/image/ab67616d00001e02d6c26d2ae723f7ab553d64cc",
-              "width": 300
-            },
-            {
-              "url": "https://i.scdn.co/image/ab67616d00004851d6c26d2ae723f7ab553d64cc",
-              "width": 64
-            }
-          ]
-        }
-      }
-    },
-    {
-      "played_at": "2026-12-20T13:12:38.221Z",
-      "track": {
-        "id": "3K9QdGbTk1f9G5nrNQEsvC",
-        "name": "Mars",
-        "duration_ms": 243793,
-        "external_urls": {
-          "spotify": "https://open.spotify.com/track/3K9QdGbTk1f9G5nrNQEsvC"
-        },
-        "artists": [
-          {
-            "id": "6AbXJxYckXHpMDApmUyP8A",
-            "name": "Beauvois"
-          }
-        ],
-        "album": {
-          "name": "Dimensions",
-          "images": [
-            {
-              "url": "https://i.scdn.co/image/ab67616d0000b273e180c0be0a502f222259b7bb",
-              "width": 640
-            },
-            {
-              "url": "https://i.scdn.co/image/ab67616d00001e02e180c0be0a502f222259b7bb",
-              "width": 300
-            },
-            {
-              "url": "https://i.scdn.co/image/ab67616d00004851e180c0be0a502f222259b7bb",
-              "width": 64
-            }
-          ]
-        }
-      }
-    },
-    {
-      "played_at": "2026-12-20T13:08:37.222Z",
-      "track": {
-        "id": "2qmmnbJ9JR3f7vofbyje5r",
-        "name": "Slow Dance",
-        "duration_ms": 234853,
-        "external_urls": {
-          "spotify": "https://open.spotify.com/track/2qmmnbJ9JR3f7vofbyje5r"
-        },
-        "artists": [
-          {
-            "id": "3l0CmX0FuQjFxr8SK7Vqag",
-            "name": "Clairo"
-          }
-        ],
-        "album": {
-          "name": "Charm",
-          "images": [
-            {
-              "url": "https://i.scdn.co/image/ab67616d0000b273193c2fafdce8f116b5ca0a78",
-              "width": 640
-            },
-            {
-              "url": "https://i.scdn.co/image/ab67616d00001e02193c2fafdce8f116b5ca0a78",
-              "width": 300
-            },
-            {
-              "url": "https://i.scdn.co/image/ab67616d00004851193c2fafdce8f116b5ca0a78",
-              "width": 64
-            }
-          ]
-        }
-      }
-    },
-    {
-      "played_at": "2026-12-20T13:04:45.119Z",
-      "track": {
-        "id": "5fa0yGdcDntqT5u5LoXkKs",
-        "name": "All We Ever Do Is Talk",
-        "duration_ms": 226133,
-        "external_urls": {
-          "spotify": "https://open.spotify.com/track/5fa0yGdcDntqT5u5LoXkKs"
-        },
-        "artists": [
-          {
-            "id": "0xPoVNPnxIIUS1vrxAYV00",
-            "name": "Del Water Gap"
-          }
-        ],
-        "album": {
-          "name": "I Miss You Already + I Haven’t Left Yet",
-          "images": [
-            {
-              "url": "https://i.scdn.co/image/ab67616d0000b2734da9d62810dc637db170c931",
-              "width": 640
-            },
-            {
-              "url": "https://i.scdn.co/image/ab67616d00001e024da9d62810dc637db170c931",
-              "width": 300
-            },
-            {
-              "url": "https://i.scdn.co/image/ab67616d000048514da9d62810dc637db170c931",
-              "width": 64
-            }
-          ]
-        }
-      }
-    },
-    {
-      "played_at": "2026-12-20T13:01:01.720Z",
-      "track": {
-        "id": "0nvGCx4zZKYN4U41LbnFPa",
-        "name": "T=0",
-        "duration_ms": 221750,
-        "external_urls": {
-          "spotify": "https://open.spotify.com/track/0nvGCx4zZKYN4U41LbnFPa"
-        },
-        "artists": [
-          {
-            "id": "2YpeBulmZw7UMGnSfV4beS",
-            "name": "Tall Ships"
-          }
-        ],
-        "album": {
-          "name": "Everything Touching",
-          "images": [
-            {
-              "url": "https://i.scdn.co/image/ab67616d0000b2733cdbdec2324c7741c2d0df4d",
-              "width": 640
-            },
-            {
-              "url": "https://i.scdn.co/image/ab67616d00001e023cdbdec2324c7741c2d0df4d",
-              "width": 300
-            },
-            {
-              "url": "https://i.scdn.co/image/ab67616d000048513cdbdec2324c7741c2d0df4d",
-              "width": 64
-            }
-          ]
-        }
-      }
-    },
-    {
-      "played_at": "2026-12-20T12:57:22.780Z",
-      "track": {
-        "id": "0JJP0IS4w0fJx01EcrfkDe",
-        "name": "Dear Maria, Count Me In",
-        "duration_ms": 182826,
-        "external_urls": {
-          "spotify": "https://open.spotify.com/track/0JJP0IS4w0fJx01EcrfkDe"
-        },
-        "artists": [
-          {
-            "id": "46gyXjRIvN1NL1eCB8GBxo",
-            "name": "All Time Low"
-          }
-        ],
-        "album": {
-          "name": "So Wrong, It's Right",
-          "images": [
-            {
-              "url": "https://i.scdn.co/image/ab67616d0000b273c8913cd7b91bb7f6bbbec305",
-              "width": 640
-            },
-            {
-              "url": "https://i.scdn.co/image/ab67616d00001e02c8913cd7b91bb7f6bbbec305",
-              "width": 300
-            },
-            {
-              "url": "https://i.scdn.co/image/ab67616d00004851c8913cd7b91bb7f6bbbec305",
-              "width": 64
-            }
-          ]
-        }
-      }
-    },
-    {
-      "played_at": "2026-12-20T12:54:22.720Z",
-      "track": {
-        "id": "3AglCqd6PT4zp2Hv7oOKBl",
-        "name": "Some Say",
-        "duration_ms": 205933,
-        "external_urls": {
-          "spotify": "https://open.spotify.com/track/3AglCqd6PT4zp2Hv7oOKBl"
-        },
-        "artists": [
-          {
-            "id": "0qT79UgT5tY4yudH9VfsdT",
-            "name": "Sum 41"
-          }
-        ],
-        "album": {
-          "name": "Chuck",
-          "images": [
-            {
-              "url": "https://i.scdn.co/image/ab67616d0000b273cb38dd3dba8a0801bc1ee03a",
-              "width": 640
-            },
-            {
-              "url": "https://i.scdn.co/image/ab67616d00001e02cb38dd3dba8a0801bc1ee03a",
-              "width": 300
-            },
-            {
-              "url": "https://i.scdn.co/image/ab67616d00004851cb38dd3dba8a0801bc1ee03a",
-              "width": 64
-            }
-          ]
-        }
-      }
-    },
-    {
-      "played_at": "2026-12-20T12:50:59.617Z",
-      "track": {
-        "id": "4wajJ1o7jWIg62YqpkHC7S",
-        "name": "Weird Fishes / Arpeggi",
-        "duration_ms": 318186,
-        "external_urls": {
-          "spotify": "https://open.spotify.com/track/4wajJ1o7jWIg62YqpkHC7S"
-        },
-        "artists": [
-          {
-            "id": "4Z8W4fKeB5YxbusRsdQVPb",
-            "name": "Radiohead"
-          }
-        ],
-        "album": {
-          "name": "In Rainbows",
-          "images": [
-            {
-              "url": "https://i.scdn.co/image/ab67616d0000b273de3c04b5fc750b68899b20a9",
-              "width": 640
-            },
-            {
-              "url": "https://i.scdn.co/image/ab67616d00001e02de3c04b5fc750b68899b20a9",
-              "width": 300
-            },
-            {
-              "url": "https://i.scdn.co/image/ab67616d00004851de3c04b5fc750b68899b20a9",
-              "width": 64
-            }
-          ]
-        }
-      }
-    },
-    {
-      "played_at": "2026-12-20T12:45:44.213Z",
-      "track": {
-        "id": "4M4taWkQGn3FcbH6tnH6mx",
-        "name": "Wishing Well",
-        "duration_ms": 200360,
-        "external_urls": {
-          "spotify": "https://open.spotify.com/track/4M4taWkQGn3FcbH6tnH6mx"
-        },
-        "artists": [
-          {
-            "id": "6FBDaR13swtiWwGhX1WQsP",
-            "name": "blink-182"
-          }
-        ],
-        "album": {
-          "name": "Neighborhoods (Deluxe Explicit Version)",
-          "images": [
-            {
-              "url": "https://i.scdn.co/image/ab67616d0000b273ab8afa7c4e5af4d75b647b6e",
-              "width": 640
-            },
-            {
-              "url": "https://i.scdn.co/image/ab67616d00001e02ab8afa7c4e5af4d75b647b6e",
-              "width": 300
-            },
-            {
-              "url": "https://i.scdn.co/image/ab67616d00004851ab8afa7c4e5af4d75b647b6e",
-              "width": 64
-            }
-          ]
-        }
-      }
-    },
-    {
-      "played_at": "2026-12-20T12:42:26.615Z",
-      "track": {
-        "id": "3jfBAo3lzwD75pOtRQiGY1",
-        "name": "絶縁",
-        "duration_ms": 390101,
-        "external_urls": {
-          "spotify": "https://open.spotify.com/track/3jfBAo3lzwD75pOtRQiGY1"
-        },
-        "artists": [
-          {
-            "id": "7mPU5YS06Msig34yoAHBHL",
-            "name": "Trooper Salute"
-          }
-        ],
-        "album": {
-          "name": "絶縁",
-          "images": [
-            {
-              "url": "https://i.scdn.co/image/ab67616d0000b27397513818642fd5279e21fe9a",
-              "width": 640
-            },
-            {
-              "url": "https://i.scdn.co/image/ab67616d00001e0297513818642fd5279e21fe9a",
-              "width": 300
-            },
-            {
-              "url": "https://i.scdn.co/image/ab67616d0000485197513818642fd5279e21fe9a",
               "width": 64
             }
           ]
