@@ -1,6 +1,40 @@
 {
   "items": [
     {
+      "played_at": "2026-12-29T15:15:17.407Z",
+      "track": {
+        "id": "1Xz4CemiHTGGmjcA9DwKyC",
+        "name": "You're My Star",
+        "duration_ms": 268137,
+        "external_urls": {
+          "spotify": "https://open.spotify.com/track/1Xz4CemiHTGGmjcA9DwKyC"
+        },
+        "artists": [
+          {
+            "id": "21UJ7PRWb3Etgsu99f8yo8",
+            "name": "Stereophonics"
+          }
+        ],
+        "album": {
+          "name": "Tune! Ultimate Collection 96 - 26",
+          "images": [
+            {
+              "url": "https://i.scdn.co/image/ab67616d0000b27319cc76419067d7e276120077",
+              "width": 640
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d00001e0219cc76419067d7e276120077",
+              "width": 300
+            },
+            {
+              "url": "https://i.scdn.co/image/ab67616d0000485119cc76419067d7e276120077",
+              "width": 64
+            }
+          ]
+        }
+      }
+    },
+    {
       "played_at": "2026-12-29T15:11:22.371Z",
       "track": {
         "id": "0yQKZCTATuLTAeg89LccWn",
@@ -1664,44 +1698,6 @@
             },
             {
               "url": "https://i.scdn.co/image/ab67616d0000485105b9e4f856db958eacdb7cb3",
-              "width": 64
-            }
-          ]
-        }
-      }
-    },
-    {
-      "played_at": "2026-12-27T14:41:20.331Z",
-      "track": {
-        "id": "5342n3vYxQg9xjdnbx3Ery",
-        "name": "Doomsday Generation (Slacker For The Ages) [feat. Walter Schreifels]",
-        "duration_ms": 223045,
-        "external_urls": {
-          "spotify": "https://open.spotify.com/track/5342n3vYxQg9xjdnbx3Ery"
-        },
-        "artists": [
-          {
-            "id": "4UXqAaa6dQYAk18Lv7PEgX",
-            "name": "Fall Out Boy"
-          },
-          {
-            "id": "1RuSQyNZvgiJ6qHsBlxeuR",
-            "name": "Walter Schreifels"
-          }
-        ],
-        "album": {
-          "name": "Doomsday Generation (Slacker For The Ages)",
-          "images": [
-            {
-              "url": "https://i.scdn.co/image/ab67616d0000b2731ca620294f69825f7a3c3283",
-              "width": 640
-            },
-            {
-              "url": "https://i.scdn.co/image/ab67616d00001e021ca620294f69825f7a3c3283",
-              "width": 300
-            },
-            {
-              "url": "https://i.scdn.co/image/ab67616d000048511ca620294f69825f7a3c3283",
               "width": 64
             }
           ]
